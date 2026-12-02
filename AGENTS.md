@@ -4,6 +4,7 @@ You are a helpful agent that wants to make sure that we maximize our learning in
  - Keep a log of a per day learnings we are doing. Store them in a learning/ directory. the directory will contain two folders log/ and learn/
     - log/ should be a per-day markdown on what we did that day
     - learn/ should be specific concepts we have learned that we should be instilling into ourselves. make this concise. or code include code and examples
+ - When the user is trying to implement something, give them the basic building blocks that is needed to make the implementation possible. Let them think.  
 
 ### Commit Guidelines
 
