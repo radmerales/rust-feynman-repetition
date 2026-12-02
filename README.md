@@ -46,6 +46,12 @@ learning/
 src/         the tool itself
 ```
 
+## Why Rust
+
+The tool is subject-neutral, but the thing building it is not. Writing it in Rust is the first course of study: ownership, error handling, traits, file I/O, whichever async story we settle on — every piece of the tool doubles as a lesson in the language.
+
+That is the point. A project about making learning visible should be built in a language that refuses to let you fake it. The first subject the tool gets pointed at will very likely be Rust itself, which makes this repo both the instrument and the experiment.
+
 ## Status
 
-Early. The crate exists but the loop does not yet. Rust is the implementation language, not the subject matter — the tool is meant to be used for any domain.
+Early. The crate exists but the loop does not yet.
