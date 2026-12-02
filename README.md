@@ -1,57 +1,30 @@
 # feynman-repetition
 
-A tool for proving to yourself that you actually learned something — about any subject, not just code.
+A tool for checking that you actually learned something, on any subject. You explain a topic to a model; it probes for gaps and records them for later review.
 
-## The idea
+## How it works
 
-Talking about a topic is easy. Explaining it from memory, plainly, without hand-waving, is not. This project makes you do the uncomfortable version, and remembers where you slipped.
+1. Study or build something.
+2. Explain it out loud or in text.
+3. The model asks follow-up questions and judges whether you understood it.
+4. The verdict and any gaps are written to `learning/`.
+5. Gaps resurface in later sessions.
 
-You talk (or type) about something you just studied or built. A model listens, asks follow-up questions, and decides whether you demonstrated understanding or just recited vocabulary. Whatever the verdict, it gets written down, so the gaps you papered over come back around later.
+It combines the Feynman technique (if you can't explain it simply, you don't know it) with spaced repetition (revisit what you got wrong).
 
-Two older ideas stitched together:
+## Scope
 
-- **Feynman technique** — if you can't explain it plainly, you don't know it yet.
-- **Spaced repetition** — what you got wrong should reappear, not be forgotten.
+Any subject: a textbook chapter, a chord progression, a paper, a language, a codebase. Rust is the implementation language, and building the tool in Rust is itself the first thing we're learning.
 
-The subject is open: a Rust borrow checker, a chapter of a chemistry textbook, a chord progression, a database internals paper, a language you're learning, an unfamiliar codebase. Nothing in the loop is specific to programming.
-
-## What it should do
-
-1. **Converse** — take a spoken or typed explanation of whatever you just learned.
-2. **Assess** — probe with questions that can't be answered by pattern-matching: why this instead of that, what happens if you change this part, what is the concept actually for.
-3. **Record** — write a short verdict into `learning/` and tag the concepts that need another pass.
-4. **Resurface** — bring back the shaky concepts on a later session instead of starting fresh.
-
-## The loop
+## Layout
 
 ```
-study / practice something
-        |
-explain it to the model
-        |
-model probes for gaps
-        |
-verdict + gaps logged in learning/
-        |
-gaps resurface on a later pass
+AGENTS.md          rules the assistant follows
+learning/log/      one markdown file per day
+learning/learn/    concise concept notes
+src/               the tool
 ```
-
-## Repo layout
-
-```
-AGENTS.md    rules the assistant follows
-learning/
-  log/       one markdown file per day: what we covered, what broke, what stuck
-  learn/     concise notes on concepts worth instilling, with examples
-src/         the tool itself
-```
-
-## Why Rust
-
-The tool is subject-neutral, but the thing building it is not. Writing it in Rust is the first course of study: ownership, error handling, traits, file I/O, whichever async story we settle on — every piece of the tool doubles as a lesson in the language.
-
-That is the point. A project about making learning visible should be built in a language that refuses to let you fake it. The first subject the tool gets pointed at will very likely be Rust itself, which makes this repo both the instrument and the experiment.
 
 ## Status
 
-Early. The crate exists but the loop does not yet.
+Early. The crate exists; the loop does not.
