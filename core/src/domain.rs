@@ -1,3 +1,5 @@
+#![allow(warnings)]
+
 use std::fmt::{self, Debug};
 
 enum Status{
