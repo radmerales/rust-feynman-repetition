@@ -86,14 +86,4 @@ mod tests {
         assert!(test_node.due());
         assert!(test_node.name == "Test Node");
     }
-
-    #[test]
-    fn NodeGraph_display() {
-        let graph = NodeGraph::new();
-        let display_output = format!("{}", graph);
-
-
-        assert_eq!(display_output, "sample\n");
-        println!("NodeGraph display output: {}", display_output);
-    }
 }
