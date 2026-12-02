@@ -41,3 +41,7 @@ Conventional Commits is a lightweight commit message specification structured as
 - Write the description in the imperative mood (e.g., "add login endpoint", not "added" or "adds").
 - Keep the first word lowercase and omit a trailing period.
 - Split changes with distinct purposes into separate commits rather than combining multiple types into one.
+
+### Pushing
+
+Before pushing always run the tests, of the changed files.
